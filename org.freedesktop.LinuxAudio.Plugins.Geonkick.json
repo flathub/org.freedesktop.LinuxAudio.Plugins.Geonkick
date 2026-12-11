@@ -68,8 +68,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/quamplex/geonkick/archive/refs/tags/v3.9.1.tar.gz",
-                    "sha256": "e5d564d9492717e5938c9e3baf1cd47f7322af84ba7f8c21e78c95bd5e9842df"
+                    "url": "https://github.com/quamplex/geonkick/archive/refs/tags/v3.9.2.tar.gz",
+                    "sha256": "1b648a3e8c57348350043623dcd4fa44a47ab1a859defd5c5e3b5d1fc0604dd5"
                 },
                 {
                     "type": "git",
